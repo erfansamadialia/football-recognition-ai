@@ -1,0 +1,29 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Trained artifacts (large binaries — don't commit these)
+models_store/checkpoints/*.pt
+models_store/embeddings_registry/*.npz
+models_store/embeddings_registry/registry.json
+!models_store/checkpoints/.gitkeep
+!models_store/embeddings_registry/.gitkeep
+
+# Dataset images (large, private) — keep folder structure only
+data/train/*
+data/val/*
+!data/train/.gitkeep
+!data/val/.gitkeep
+
+.env
+*.log
+.DS_Store
+.pytest_cache/
+.idea/
+.vscode/
+
+# Downloaded via scripts/download_face_model.py - not committed (fetch fresh instead)
+app/inference/models/*.onnx
+!app/inference/models/.gitkeep

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "mehdi_taremi",
+    "name_en": "Mehdi Taremi",
+    "name_fa": "مهدی طارمی",
+    "position_en": "Striker",
+    "position_fa": "مهاجم",
+    "club_en": "Inter Milan",
+    "club_fa": "اینتر میلان",
+    "national_team_en": "Iran",
+    "national_team_fa": "ایران",
+    "bio_en": "Mehdi Taremi is an Iranian professional footballer who plays as a striker. Known for his aerial ability and clinical finishing, he has been the captain and top scorer for the Iranian national team in multiple tournaments, and moved to Inter Milan after a successful spell at FC Porto.",
+    "bio_fa": "مهدی طارمی فوتبالیست حرفه‌ای ایرانی است که در پست مهاجم بازی می‌کند. او که به توانایی هوایی و تمام‌کنندگی دقیق معروف است، در چندین تورنمنت کاپیتان و بهترین گلزن تیم ملی ایران بوده و پس از دوره‌ای موفق در پورتو به اینتر میلان پیوست.",
+    "stats": { "caps": 76, "goals": 45, "assists": 15 }
+  },
+  {
+    "id": "sardar_azmoun",
+    "name_en": "Sardar Azmoun",
+    "name_fa": "سردار آزمون",
+    "position_en": "Striker",
+    "position_fa": "مهاجم",
+    "club_en": "Roma",
+    "club_fa": "رم",
+    "national_team_en": "Iran",
+    "national_team_fa": "ایران",
+    "bio_en": "Sardar Azmoun is one of Iran's most prolific strikers, nicknamed the 'Iranian Messi' early in his career for his pace and finishing. He has played for clubs including Rubin Kazan, Zenit Saint Petersburg, Bayer Leverkusen and Roma.",
+    "bio_fa": "سردار آزمون یکی از پرگل‌ترین مهاجمان ایران است که در ابتدای دوران بازیگری‌اش به دلیل سرعت و گلزنی به «مسی ایرانی» ملقب شد. او برای باشگاه‌هایی از جمله روبین کازان، زنیت سن‌پترزبورگ، بایر لورکوزن و رم بازی کرده است.",
+    "stats": { "caps": 80, "goals": 48, "assists": 12 }
+  },
+  {
+    "id": "alireza_jahanbakhsh",
+    "name_en": "Alireza Jahanbakhsh",
+    "name_fa": "علیرضا جهانبخش",
+    "position_en": "Winger",
+    "position_fa": "وینگر",
+    "club_en": "Feyenoord",
+    "club_fa": "فاینورد",
+    "national_team_en": "Iran",
+    "national_team_fa": "ایران",
+    "bio_en": "Alireza Jahanbakhsh is an Iranian winger known for his time in the Dutch Eredivisie, where he won the Eredivisie top scorer award before moving to Brighton & Hove Albion in the Premier League.",
+    "bio_fa": "علیرضا جهانبخش وینگر ایرانی است که به خاطر دوران بازی‌اش در اردیویسی هلند شناخته می‌شود، جایی که عنوان آقای گلی اردیویسی را کسب کرد و سپس به برایتون در لیگ برتر انگلیس پیوست.",
+    "stats": { "caps": 76, "goals": 18, "assists": 20 }
+  },
+  {
+    "id": "ali_gholizadeh",
+    "name_en": "Ali Gholizadeh",
+    "name_fa": "علی قلی‌زاده",
+    "position_en": "Attacking Midfielder / Winger",
+    "position_fa": "هافبک هجومی / وینگر",
+    "club_en": "Charleroi",
+    "club_fa": "شارلروا",
+    "national_team_en": "Iran",
+    "national_team_fa": "ایران",
+    "bio_en": "Ali Gholizadeh is a creative Iranian attacking midfielder known for dribbling and long-range strikes, who built his European reputation at Belgian club Charleroi.",
+    "bio_fa": "علی قلی‌زاده هافبک خلاق و هجومی ایرانی است که به دریبل‌زنی و شوت‌های راه دور معروف است و شهرت اروپایی خود را در باشگاه بلژیکی شارلروا ساخت.",
+    "stats": { "caps": 45, "goals": 10, "assists": 9 }
+  },
+  {
+    "id": "saman_ghoddos",
+    "name_en": "Saman Ghoddos",
+    "name_fa": "سامان قدوس",
+    "position_en": "Attacking Midfielder / Winger",
+    "position_fa": "هافبک هجومی / وینگر",
+    "club_en": "Al-Fayha",
+    "club_fa": "الفیحاء",
+    "national_team_en": "Iran",
+    "national_team_fa": "ایران",
+    "bio_en": "Saman Ghoddos is a Swedish-born Iranian attacking midfielder who came through Swedish football before playing in France and England, including a spell at Brentford in the Premier League.",
+    "bio_fa": "سامان قدوس هافبک هجومی ایرانی متولد سوئد است که فوتبال خود را در سوئد آغاز کرد و سپس در فرانسه و انگلیس از جمله برنتفورد در لیگ برتر بازی کرد.",
+    "stats": { "caps": 55, "goals": 8, "assists": 11 }
+  }
+]

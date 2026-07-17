@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  football-recognition-api:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "8000:8000"
+    volumes:
+      - ../models_store:/app/models_store
+      - ../data:/app/data
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+    restart: unless-stopped

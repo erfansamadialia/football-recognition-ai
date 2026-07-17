@@ -1,0 +1,57 @@
+project:
+  name: "football-player-recognition"
+  seed: 42
+  languages: ["en", "fa"]
+  default_language: "en"
+
+data:
+  train_dir: "data/train"
+  val_dir: "data/val"
+  image_size: 224
+  num_workers: 0
+  batch_size: 8
+
+preprocessing:
+  face_crop: true
+  face_crop_margin: 0.35
+  min_face_size: 40
+
+model:
+  backbone: "efficientnetv2_rw_s"
+  pretrained: true
+  embedding_dim: 512
+  dropout: 0.3
+  num_classes: null
+
+training:
+  epochs: 40
+  learning_rate: 0.0003
+  weight_decay: 0.00001
+  label_smoothing: 0.1
+  mixed_precision: true
+  grad_clip_norm: 5.0
+  early_stopping_patience: 8
+  checkpoint_dir: "models_store/checkpoints"
+  save_every_epochs: 1
+  save_every_steps: 200
+  keep_last_n: 3
+  auto_resume: true
+
+inference:
+  confidence_threshold: 55.0
+  open_set_similarity_threshold: 0.62
+  checkpoint_to_load: "models_store/checkpoints/best.pt"
+  embeddings_registry: "models_store/embeddings_registry/registry.json"
+
+rag:
+  knowledge_base_path: "data/knowledge_base/players_kb.json"
+  vector_store_path: "models_store/embeddings_registry/kb_vector_store.npz"
+  embedding_model: "paraphrase-multilingual-MiniLM-L12-v2"
+  top_k: 3
+  generation_mode: "extractive"
+  llm_model: "claude-sonnet-4-6"
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  cors_origins: ["*"]
